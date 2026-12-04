@@ -276,6 +276,17 @@ export default async function FacilityProfilePage({
                                     {data.name}
                                 </h1>
                                 <div className="text-center">{data.type}</div>
+                                {data.managedBy && (
+                                    <div
+                                        data-testid="facility-managed-by"
+                                        className="mt-2 text-center text-sm md:text-base"
+                                    >
+                                        <span className="font-semibold">
+                                            {t("managedBy")}:
+                                        </span>{" "}
+                                        {data.managedBy}
+                                    </div>
+                                )}
                                 {/* Admin pages are English-only, so this link
                                     has no locale prefix */}
                                 {inAdminSession && (
