@@ -253,7 +253,6 @@ export default async function FacilityProfilePage({
                             <div className="h-[200px] w-[200px] rounded-3xl bg-orange-50 p-10">
                                 <ImageComponent
                                     src={DefaultFacilityIconImage}
-                                    sizes="200px"
                                     placeholder="blur"
                                     width={200}
                                     alt={tCard("placeholderAlt")}

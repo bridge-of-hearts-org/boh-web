@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
+import {
+    DEVICE_SIZES,
+    IMAGE_CACHE_TTL_SECONDS,
+    IMAGE_QUALITIES,
+    IMAGE_SIZES,
+} from "./src/utils/imageConfig";
 import { photoFolderFor } from "./src/utils/photoFolder";
 
 const nextConfig: NextConfig = {
@@ -10,6 +16,12 @@ const nextConfig: NextConfig = {
         NEXT_PUBLIC_PHOTO_FOLDER: photoFolderFor(process.env.VERCEL_ENV),
     },
     images: {
+        /* Fewer widths and one quality keep Image Optimization usage within
+           the Vercel plan (see src/utils/imageConfig.ts) */
+        deviceSizes: DEVICE_SIZES,
+        imageSizes: IMAGE_SIZES,
+        qualities: IMAGE_QUALITIES,
+        minimumCacheTTL: IMAGE_CACHE_TTL_SECONDS,
         remotePatterns: [
             {
                 protocol: "https",

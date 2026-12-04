@@ -25,7 +25,6 @@ export default async function MenuBar() {
                 <Link href="/">
                     <ImageComponent
                         src={MenuLogo}
-                        sizes="220px"
                         width={220}
                         height={50}
                         placeholder="blur"

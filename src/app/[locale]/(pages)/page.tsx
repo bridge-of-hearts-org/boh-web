@@ -97,7 +97,6 @@ export default async function HomePage({ params }: HomePageProps) {
                         <div className="flex w-[280px] flex-col items-center gap-4">
                             <ImageComponent
                                 src={StatFacilityDroneImage}
-                                sizes="280px"
                                 height={230}
                                 alt={t("aerialAlt")}
                             />
@@ -110,7 +109,6 @@ export default async function HomePage({ params }: HomePageProps) {
                         <div className="flex w-[280px] flex-col items-center gap-4">
                             <ImageComponent
                                 src={StatDonationBoxesImage}
-                                sizes="280px"
                                 height={230}
                                 alt={t("donationsAlt")}
                             />
@@ -123,7 +121,6 @@ export default async function HomePage({ params }: HomePageProps) {
                         <div className="flex w-[280px] flex-col items-center gap-4">
                             <ImageComponent
                                 src={StatSmilingChildrenImage}
-                                sizes="280px"
                                 height={230}
                                 alt={t("uniformsAlt")}
                             />
