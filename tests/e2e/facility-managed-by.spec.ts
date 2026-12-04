@@ -30,7 +30,7 @@ test.describe("Managed By on the facility profile page", () => {
         await page.goto(`/facility/${slug}`);
         const managedBy = page.getByTestId("facility-managed-by");
         await expect(managedBy).toBeVisible();
-        await expect(managedBy).toContainText("Managed By:");
+        await expect(managedBy).toContainText("Managed By");
         await expect(managedBy).toContainText(org.replace(/\s+/g, " "));
     });
 
@@ -40,6 +40,6 @@ test.describe("Managed By on the facility profile page", () => {
         await page.goto(`/si/facility/${slug}`);
         const managedBy = page.getByTestId("facility-managed-by");
         await expect(managedBy).toBeVisible();
-        await expect(managedBy).toContainText("කළමනාකරණය:");
+        await expect(managedBy).toContainText("කළමනාකරණය");
     });
 });

@@ -279,12 +279,12 @@ export default async function FacilityProfilePage({
                                 {data.managedBy && (
                                     <div
                                         data-testid="facility-managed-by"
-                                        className="mt-2 text-center text-sm md:text-base"
+                                        className="mt-5 flex flex-col items-center text-center text-sm md:text-base"
                                     >
                                         <span className="font-semibold">
-                                            {t("managedBy")}:
-                                        </span>{" "}
-                                        {data.managedBy}
+                                            {t("managedBy")}
+                                        </span>
+                                        <span>{data.managedBy}</span>
                                     </div>
                                 )}
                                 {/* Admin pages are English-only, so this link
