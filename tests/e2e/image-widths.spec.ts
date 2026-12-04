@@ -38,7 +38,9 @@ test.describe("Optimized image widths", () => {
     test("directory listing photos ask for only a 1x and a 2x width", async ({
         page,
     }) => {
-        await page.goto("/directory");
+        /* Enough listings that some have photos, whichever database the
+           deployment reads */
+        await page.goto("/directory?itemsPerPage=100");
         const photo = page
             .getByTestId("listing-photo-carousel")
             .first()
