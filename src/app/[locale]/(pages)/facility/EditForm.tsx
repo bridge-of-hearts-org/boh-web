@@ -1445,7 +1445,6 @@ export default function EditForm(props: EditFormProps) {
                                             formData.slug,
                                             photo.fileName,
                                         )}
-                                        sizes="200px"
                                         width={200}
                                         height={200}
                                         alt={`Photo ${index + 1}`}
