@@ -20,7 +20,6 @@ export default function Contact() {
                 <ImageComponent
                     src={emailIcon}
                     height={80}
-                    sizes="80px"
                     alt={t("envelopeAlt")}
                     title="Email icons created by Freepik - Flaticon"
                 />

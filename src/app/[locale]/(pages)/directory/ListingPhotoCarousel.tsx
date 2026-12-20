@@ -64,7 +64,6 @@ export default function ListingPhotoCarousel({
                     /* A new key per photo restarts the blur-in while it loads */
                     key={fileName}
                     src={photoUrl(slug, fileName)}
-                    sizes="180px"
                     width={180}
                     height={180}
                     alt={

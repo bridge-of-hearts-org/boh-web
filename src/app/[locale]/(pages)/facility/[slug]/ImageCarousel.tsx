@@ -65,7 +65,6 @@ export default function ImageCarousel({ slug, photos }: ImageCarouselProps) {
                     <ImageComponent
                         key={photo.fileName}
                         src={photoUrl(slug, photo.fileName)}
-                        sizes="220px"
                         width={220}
                         height={220}
                         onClick={() => {

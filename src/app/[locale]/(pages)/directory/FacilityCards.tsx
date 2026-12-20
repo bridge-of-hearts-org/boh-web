@@ -100,7 +100,6 @@ export async function FacilityCards(props: FacilityCardProps) {
                                         <div className="h-[180px] w-[180px] rounded-3xl bg-orange-50 p-10">
                                             <ImageComponent
                                                 src={DefaultFacilityIconImage}
-                                                sizes="180px"
                                                 placeholder="blur"
                                                 width={180}
                                                 alt={t("placeholderAlt")}

@@ -28,7 +28,6 @@ export default function About() {
                     <ImageComponent
                         src={VolunteerIcon}
                         height={100}
-                        sizes="100px"
                         alt={t("handsAlt")}
                         title="Icon created by Freepik - Flaticon"
                         className="object-contain"
@@ -39,7 +38,6 @@ export default function About() {
                     <ImageComponent
                         src={ChildrenIcon}
                         height={100}
-                        sizes="100px"
                         alt={t("childrenAlt")}
                         title="Children icons created by Freepik - Flaticon"
                         className="object-contain"
@@ -53,7 +51,6 @@ export default function About() {
                     <ImageComponent
                         src={DonationIcon}
                         height={100}
-                        sizes="100px"
                         alt={t("donationAlt")}
                         title="Food donation icons created by iconixarPro - Flaticon"
                         className="object-contain"

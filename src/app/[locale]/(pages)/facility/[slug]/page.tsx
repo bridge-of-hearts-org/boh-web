@@ -253,7 +253,6 @@ export default async function FacilityProfilePage({
                             <div className="h-[200px] w-[200px] rounded-3xl bg-orange-50 p-10">
                                 <ImageComponent
                                     src={DefaultFacilityIconImage}
-                                    sizes="200px"
                                     placeholder="blur"
                                     width={200}
                                     alt={tCard("placeholderAlt")}
@@ -276,6 +275,17 @@ export default async function FacilityProfilePage({
                                     {data.name}
                                 </h1>
                                 <div className="text-center">{data.type}</div>
+                                {data.managedBy && (
+                                    <div
+                                        data-testid="facility-managed-by"
+                                        className="mt-5 flex flex-col items-center text-center text-sm md:text-base"
+                                    >
+                                        <span className="font-semibold">
+                                            {t("managedBy")}
+                                        </span>
+                                        <span>{data.managedBy}</span>
+                                    </div>
+                                )}
                                 {/* Admin pages are English-only, so this link
                                     has no locale prefix */}
                                 {inAdminSession && (

@@ -21,7 +21,6 @@ export default function Footer() {
                     placeholder="blur"
                     width={100}
                     height={100}
-                    sizes="100px"
                     alt={t("logoAlt")}
                     className="h-[100px] w-[100px] rounded-none object-contain p-2"
                 />
@@ -63,7 +62,6 @@ export default function Footer() {
                         <ImageComponent
                             src={InstagramIcon}
                             width={40}
-                            sizes="40px"
                             alt={t("instagramAlt")}
                             className="rounded-none"
                             title="Instagram icons created by Freepik - Flaticon"
@@ -78,7 +76,6 @@ export default function Footer() {
                         <ImageComponent
                             src={FacebookLogo}
                             width={35}
-                            sizes="35px"
                             alt={t("facebookAlt")}
                             className="invert"
                         />
